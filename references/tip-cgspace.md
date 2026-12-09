@@ -22,6 +22,7 @@ New: https://tip.alliance.cgiar.org/CgspaceSubmission/create. List: /CgspaceSubm
 
 - Selecting the project sets "contributes to a Science Program?" and ToC mapping to Yes. Run `noScienceProgram()` (if the user said no) right before every Save Draft or Send; otherwise saving fails with "Select the High Level Output...". TIP re-sets it on every reload.
 - Science Program (CGIAR portfolio) is not the Lever (Alliance area, `lever_field`, filled from authors). Ask about the Science Program separately; never infer it.
+- The library returns items whose file does not print the authors listed in TIP (2026-12-09: infographics with logos only). Before filling Authors, read who the file names; if it names none, tell the user before submitting (add an authors line to the file, or use the institutions as corporate authors).
 - Affiliation "International Center for Tropical Agriculture" fills country Kenya: tell the user.
 - Same-name sponsors in several countries (DFAT Ireland and Australia): pick the document's country.
 - Peer review is disabled for Reports. Year needs a full date; if only a year is known, use the PDF creation date and say so.
